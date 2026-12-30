@@ -69,9 +69,6 @@ python src/digital_twin.py         # trains models, writes dashboard/*.json
 ## Demo Video (min. 20 minutes)
 [ADD UNLISTED YOUTUBE LINK OR POWERPOINT RECORDING LINK]
 
-## Presentation (PDF/PPT)
-[ADD FILE LINK]
-
 ## Limitations and Next Steps
 - Data is synthetic; clinical validity is not established.
 - Positive class is rare; use precision/recall and calibration on real data.
